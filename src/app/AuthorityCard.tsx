@@ -16,6 +16,12 @@ const withSideStreet = (text: string, edge: boolean) => (edge ? `${text} ${hu.au
 
 /** `address`: the pin's street address, which names the place type on a district street. */
 export function reasonText(r: Reason, address?: string | null): string {
+  const base = baseReasonText(r, address)
+  // III (D59): the district body may also tow on capital areas.
+  return 'districtTows' in r && r.districtTows ? `${base} ${hu.authority.reason.capitalRoadDistrictTows}` : base
+}
+
+function baseReasonText(r: Reason, address?: string | null): string {
   const t = hu.authority.reason
   const road = (x: { name: string; section: string | null }) => (x.section ? `${x.name}, ${x.section}` : x.name)
   const kind = (name: string) => placeKind(name) ?? t.roadFallback

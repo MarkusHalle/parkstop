@@ -41,13 +41,14 @@ export interface RoadRef {
 export type Reason =
   | { code: 'district-street' }
   | { code: 'no-own-body' }
-  | { code: 'capital-road'; road: RoadRef }
+  /** `districtTows` (on every FÖRI capital reason): the district body may also tow on all capital areas here (III, II.1 m); D59. */
+  | { code: 'capital-road'; road: RoadRef; districtTows?: boolean }
   /** Nearest capital road is 8–15 m away (owner's choice 2026-11-12): FÖRI, but bizonytalan. */
-  | { code: 'capital-road-edge'; road: RoadRef }
+  | { code: 'capital-road-edge'; road: RoadRef; districtTows?: boolean }
   /** `partial && (!cutApplied || cutApprox)`: section ends not placed on the map. `edge`: pin 8–15 m from the road. */
-  | { code: 'capital-road-unplaced'; road: RoadRef; edge: boolean }
+  | { code: 'capital-road-unplaced'; road: RoadRef; edge: boolean; districtTows?: boolean }
   /** `kind === 'square'` (or another area-like kind): squares and parks are bizonytalan. `edge`: pin 8–15 m from the road. */
-  | { code: 'capital-square'; road: RoadRef; edge: boolean }
+  | { code: 'capital-square'; road: RoadRef; edge: boolean; districtTows?: boolean }
   /** Road section listed in the district's `districtActsOn` with scope "full". */
   | { code: 'district-acts-on'; road: RoadRef }
   /** Listed with scope "narrower": FÖRI stays primary, district first alternative. */

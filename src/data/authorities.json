@@ -817,11 +817,12 @@
       "ownBody": true,
       "primaryId": "district-03",
       "policeId": "police-03",
-      "capitalRoads": "unknown",
-      "capitalRoadsBasis": "none",
-      "agreement": "Agreement approved by 18/2014. (I. 29.) Főv. Kgy. h. (annex 4/c) read: II.1 a)–m) subtasks on all capital areas, incl. k) wheel clamps and m) towing of vehicles parked in breach of KRESZ (police notified); no explicit fine clause. The district body clamps and tows on capital roads, so FÖRI-only is not safe; left unknown (O9). No amendment found through 2026-11-17.",
+      "capitalRoads": "fori",
+      "capitalRoadsBasis": "verified",
+      "capitalRoadsDistrictTows": true,
+      "agreement": "Agreement FPH015/51-6/2014 (signed by all parties), approved by 18/2014. (I. 29.) Főv. Kgy. h.: II.1 a)–m) subtasks on all capital areas, no exclusions, incl. k) wheel clamps and m) towing of vehicles parked in breach of KRESZ (police notified); no fine clause. FÖRI stays primary (it fines); the district body may also tow and is the first alternative (D59). Checked 2026-11-26 against the signed copy FÖRI publishes on fori.hu (Rólunk, Együttműködési megállapodások; FÖRI letter III/2994//2/2026 points there): researcher + Fable sceptic, page by page (O9, D59).",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/85882?fileId=117523",
-      "verifiedOn": "2026-11-17"
+      "verifiedOn": "2026-11-26"
     },
     {
       "district": 4,
@@ -943,13 +944,13 @@
           "scope": "full"
         }
       ],
-      "agreement": "FPH015/36-5/2014, approved 142/2014. (II. 26.); amended by 676/2021. (III. 31.): the district body acts (incl. KRESZ checks, towing) only on an enumerated list of capital areas; FÖRI on all others.",
+      "agreement": "FPH015/36-5/2014, approved 142/2014. (II. 26.); amended by 675/2021. (III. 31.): the district body acts (incl. KRESZ checks, towing) only on an enumerated list of capital areas; FÖRI on all others.",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/110570?fileId=174281&filename=01_el%C3%B6terjeszt%C3%A9s.pdf&key=fovarosi-kozgyules-nyilvanos-ulesei&organizationtype=2&parentId=12170&parenttype=2&prevaction=DvdItem&prevcont=Session&sessionType=1&type=5",
       "verifiedOn": "2026-11-12",
       "districtActsOnSource": {
         "url": "https://einfoszab.budapest.hu/File/DownloadDvD/110570?fileId=174077",
         "verifiedOn": "2026-11-12",
-        "devNote": "676/2021. (III. 31.) Főv. Kgy. h., signed 2021-05-17; list in annex 1b / consolidated 1c II.1; KRESZ enforcement = II.1 o). No later amendment found through 2026-11-12. Ferdinánd híd underpass (VI) has no decree row of its own. Sceptic (Fable) re-read the page images 2026-11-12: list CONFIRMED (14 items), KRESZ clause II.1 o) is in the adopted 1b text. Towing: district on listed areas except vehicles obstructing public transport (FÖRI)."
+        "devNote": "675/2021. (III. 31.) Főv. Kgy. h., signed 2021-05-17; list in annex 1b / consolidated 1c II.1; KRESZ enforcement = II.1 o). No later amendment found through 2026-11-12. Ferdinánd híd underpass (VI) has no decree row of its own. Sceptic (Fable) re-read the page images 2026-11-12: list CONFIRMED (14 items), KRESZ clause II.1 o) is in the adopted 1b text. Towing: district on listed areas except vehicles obstructing public transport (FÖRI)."
       }
     },
     {
@@ -1084,13 +1085,13 @@
           "scope": "full"
         }
       ],
-      "agreement": "FPH015/44-6/2015, approved 249/2015. (III. 23.); amended by 677/2021. (III. 31.): the district body acts (incl. KRESZ checks) only on an enumerated list of capital areas; FÖRI on all others. 2025-05-21 district request for more FÖRI patrols: no outcome found.",
+      "agreement": "FPH015/44-6/2015, approved 249/2015. (III. 23.); amended by 676/2021. (III. 31.): the district body acts (incl. KRESZ checks) only on an enumerated list of capital areas; FÖRI on all others. 2025-05-21 district request for more FÖRI patrols: no outcome found.",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/110570?fileId=174281&filename=01_el%C3%B6terjeszt%C3%A9s.pdf&key=fovarosi-kozgyules-nyilvanos-ulesei&organizationtype=2&parentId=12170&parenttype=2&prevaction=DvdItem&prevcont=Session&sessionType=1&type=5",
       "verifiedOn": "2026-11-12",
       "districtActsOnSource": {
         "url": "https://einfoszab.budapest.hu/File/DownloadDvD/110570?fileId=174077",
         "verifiedOn": "2026-11-12",
-        "devNote": "677/2021. (III. 31.) Főv. Kgy. h., signed 2021-04-29; list in annex 2b / consolidated 2c Melléklet 1.; KRESZ enforcement = II.1 p). No later amendment found through 2026-11-12. Ferdinánd híd underpass (VI) has no decree row of its own. Sceptic (Fable) re-read the page images 2026-11-12: list CONFIRMED (20 items), KRESZ clause II.1 p) is in the adopted 2b text. FÖRI does all hazard towing in VII. VII council 183/2025. (V. 21.) asked for more FÖRI patrols; only KKVB 302/2025. (09.01.) followed, not an amendment."
+        "devNote": "676/2021. (III. 31.) Főv. Kgy. h., signed 2021-04-29; list in annex 2b / consolidated 2c Melléklet 1.; KRESZ enforcement = II.1 p). No later amendment found through 2026-11-12. Ferdinánd híd underpass (VI) has no decree row of its own. Sceptic (Fable) re-read the page images 2026-11-12: list CONFIRMED (20 items), KRESZ clause II.1 p) is in the adopted 2b text. FÖRI does all hazard towing in VII. VII council 183/2025. (V. 21.) asked for more FÖRI patrols; only KKVB 302/2025. (09.01.) followed, not an amendment."
       }
     },
     {
@@ -1099,11 +1100,11 @@
       "ownBody": true,
       "primaryId": "district-08",
       "policeId": "police-08",
-      "capitalRoads": "unknown",
-      "capitalRoadsBasis": "none",
-      "agreement": "Agreement FPH015/107-7/2014, approved by 872/2014. (VI. 30.) Főv. Kgy. h. (annex 3/c) read: II.1 a)–j) subtasks except underpasses, incl. i) wheel clamps on irregularly parked vehicles; FÖRI tows dangerous, plate-less and broken-down vehicles (III.1); no explicit KRESZ sanctioning. But FÖRI orders III/1626/3/2023 (József körút) and III/1194/3/2025 (Orczy út), seen only on Járókelő, transfer parking reports on capital roads to the district body; left unknown (O9). Body is Józsefvárosi Rendészet from 2026-04-01 (decree 25/2025. (XII. 11.)); capital agreement not amended through 2026-11-17.",
+      "capitalRoads": "fori",
+      "capitalRoadsBasis": "inferred",
+      "agreement": "Agreement FPH015/107-7/2014, approved by 872/2014. (VI. 30.) Főv. Kgy. h.: II.1 a)–j) subtasks on capital areas except pedestrian underpasses and their surface areas, incl. i) wheel clamps on irregularly parked vehicles; no KRESZ fine or towing for the district body. III.1 (whole district): FÖRI tows dangerous vehicles, plate-less vehicles and broken-down vehicles on main roads. FÖRI orders on Járókelő forwarded some capital-road parking reports to the district body (clamp clause); FÖRI stays primary (D59). 2015-05-22 letter: tasks carried out by the Polgármesteri Hivatal Közterület-felügyeleti Ügyosztály; body is Józsefvárosi Rendészet from 2026-04-01 (decree 25/2025. (XII. 11.)). Checked 2026-11-26 against the signed copy FÖRI publishes on fori.hu (Rólunk, Együttműködési megállapodások; FÖRI letter III/2994//2/2026 points there): researcher + Fable sceptic, page by page (O9, D59).",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/87146?fileId=121716",
-      "verifiedOn": "2026-11-17"
+      "verifiedOn": "2026-11-26"
     },
     {
       "district": 9,
@@ -1378,11 +1379,11 @@
       "ownBody": true,
       "primaryId": "district-14",
       "policeId": "police-14",
-      "capitalRoads": "unknown",
-      "capitalRoadsBasis": "none",
-      "agreement": "Agreement FPH015/114-4/2014 (signed, Főpolgármester stamp 2014-03-13), approved by 21/2014. (I. 29.) Főv. Kgy. h., read: II.1 a)–l) subtasks on capital areas incl. j) wheel clamps, no explicit KRESZ sanctioning; annex 1 Városliget block all FÖRI. But a FÖRI reply of 2026-05-07 (quoted on Járókelő) says FÖRI has no competence at Horvát Boldizsár utca 1 under this agreement and passed the parking report to Zuglói Önkormányzati Rendészet; left unknown (O9). No amendment found through 2026-11-17.",
+      "capitalRoads": "fori",
+      "capitalRoadsBasis": "inferred",
+      "agreement": "Agreement FPH015/114-4/2014 (signed), approved by 21/2014. (I. 29.) Főv. Kgy. h.: II.1 a)–l) subtasks on capital areas incl. j) wheel clamps, no KRESZ fine or towing; annex 1 keeps the Városliget block with FÖRI, including its perimeter sections of Dózsa György út, Ajtósi Dürer sor, Hermina út and Hungária körút. A FÖRI reply of 2026-05-07 (Járókelő) passed a parking report to Zuglói Önkormányzati Rendészet (clamp clause); FÖRI stays primary (D59). Checked 2026-11-26 against the signed copy FÖRI publishes on fori.hu (Rólunk, Együttműködési megállapodások; FÖRI letter III/2994//2/2026 points there): researcher + Fable sceptic, page by page (O9, D59).",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/131243?fileId=216496",
-      "verifiedOn": "2026-11-17"
+      "verifiedOn": "2026-11-26"
     },
     {
       "district": 15,
@@ -1462,11 +1463,11 @@
       "ownBody": true,
       "primaryId": "district-21",
       "policeId": "police-21",
-      "capitalRoads": "unknown",
-      "capitalRoadsBasis": "none",
-      "agreement": "Agreement approved by 146/2014. (II. 26.) Főv. Kgy. h. (annex 6/c) read: II.1 a)–m) subtasks incl. j) wheel clamps, no KRESZ sanctioning or towing on capital areas. But csepel.hu (2025-08-28) reports the district body towing cars for irregular parking on capital roads (Szent István út, Színesfém utca, Védgát utca), so practice differs from the text; left unknown (O9). No amendment found through 2026-11-17.",
+      "capitalRoads": "fori",
+      "capitalRoadsBasis": "inferred",
+      "agreement": "Agreement FPH015/109-6/2014 (signed), approved by 146/2014. (II. 26.) Főv. Kgy. h.: II.1 a)–m) subtasks on all capital areas incl. j) wheel clamps, no KRESZ fine or towing for the district body. csepel.hu (2025-08-28) reports the district body towing on capital roads; the agreement gives no basis for it. FÖRI stays primary (D59). Checked 2026-11-26 against the signed copy FÖRI publishes on fori.hu (Rólunk, Együttműködési megállapodások; FÖRI letter III/2994//2/2026 points there): researcher + Fable sceptic, page by page (O9, D59).",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/86125?fileId=118112",
-      "verifiedOn": "2026-11-17"
+      "verifiedOn": "2026-11-26"
     },
     {
       "district": 22,
@@ -1474,11 +1475,11 @@
       "ownBody": true,
       "primaryId": "district-22",
       "policeId": "police-22",
-      "capitalRoads": "unknown",
-      "capitalRoadsBasis": "none",
-      "agreement": "Agreement approved by 26/2014. (I. 29.) Főv. Kgy. h. (annex 12/c) and district decree 3/2014. (II. 11.) read: II.1 a)–l) subtasks incl. k) wheel clamps, no explicit KRESZ sanctioning. But a FÖRI Hatósági Osztály letter (III/387/2/2024, 2024-03-05, seen only on Járókelő) says checking irregular waiting on Nagytétényi út (capital road 2/1214) is the district body's task under the agreement; left unknown (O9). No amendment found through 2026-11-17.",
+      "capitalRoads": "fori",
+      "capitalRoadsBasis": "inferred",
+      "agreement": "Agreement FPH015/39-6/2014 (signed), approved by 26/2014. (I. 29.) Főv. Kgy. h. and district decree 3/2014. (II. 11.): II.1 a)–l) subtasks on all capital areas incl. k) wheel clamps, no KRESZ fine or towing for the district body. A FÖRI letter (III/387/2/2024, Járókelő) called irregular waiting on Nagytétényi út the district body's task (clamp clause); FÖRI stays primary (D59). Checked 2026-11-26 against the signed copy FÖRI publishes on fori.hu (Rólunk, Együttműködési megállapodások; FÖRI letter III/2994//2/2026 points there): researcher + Fable sceptic, page by page (O9, D59).",
       "sourceUrl": "https://einfoszab.budapest.hu/File/DownloadDvD/85882?fileId=117540",
-      "verifiedOn": "2026-11-17"
+      "verifiedOn": "2026-11-26"
     },
     {
       "district": 23,

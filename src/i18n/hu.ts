@@ -117,6 +117,8 @@ export const hu = {
       squareFallback: 'tér vagy terület',
       noOwnBody: 'A kerületnek nincs saját közterület-felügyelete, ezért a FÖRI intézkedik.',
       capitalRoad: (kind: string, road: string) => `Fővárosi kezelésű ${kind} (${road}) – itt a FÖRI intézkedik.`,
+      /** III (D59): the district body may tow here too; it is the first alternative below. */
+      capitalRoadDistrictTows: 'Ebben a kerületben a kerületi közterület-felügyelet is elszállíttathatja a szabálytalanul parkoló autót – ha ez kell, válaszd lent.',
       capitalRoadEdge: (road: string, m: number) =>
         `A jelölő ${m}\u00a0méterre van egy fővárosi kezelésű úttól (${road}). Ha az autó a mellékutcában áll, válaszd lent a kerületi felügyeletet.`,
       capitalRoadUnplaced: (road: string) =>

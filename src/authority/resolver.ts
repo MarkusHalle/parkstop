@@ -69,6 +69,8 @@ export interface DistrictRule {
   primaryId: string
   policeId: string | null
   capitalRoads?: string
+  /** The agreement lets the district body tow KRESZ-breaching cars on all capital roads (III, II.1 m); FÖRI stays primary (D59). */
+  capitalRoadsDistrictTows?: boolean
   districtActsOn?: DistrictActsOn[]
   verifiedOn: string
 }
@@ -414,11 +416,13 @@ export function createResolver(data: ResolverData): Resolver {
           const [ri, rd] = unlisted ?? candidates[0]
           const p = roadFeatures[ri].properties
           const road = roadRef(ri, rd)
+          // III (D59): the district body may also tow on all capital areas, whatever the reason.
+          const tows = dRule?.capitalRoadsDistrictTows && body ? { districtTows: true } : {}
           let reason: Reason
-          if (p.kind === 'square') reason = { code: 'capital-square', road, edge }
-          else if (p.partial && (!p.cutApplied || p.cutApprox)) reason = { code: 'capital-road-unplaced', road, edge }
-          else if (edge) reason = { code: 'capital-road-edge', road }
-          else reason = { code: 'capital-road', road }
+          if (p.kind === 'square') reason = { code: 'capital-square', road, edge, ...tows }
+          else if (p.partial && (!p.cutApplied || p.cutApprox)) reason = { code: 'capital-road-unplaced', road, edge, ...tows }
+          else if (edge) reason = { code: 'capital-road-edge', road, ...tows }
+          else reason = { code: 'capital-road', road, ...tows }
           return { primary: fori, primaryRole: 'fori', reason, confidence: reason.code === 'capital-road' ? 'valószínű' : 'bizonytalan' }
         }
         if (narrower) {

@@ -487,6 +487,20 @@ describe('resolver: sceptic regressions (real data)', () => {
     expect(at(47.45506, 19.11388).primary.id).toBe('fori')
   })
 
+  it('O9 (D59, 2026-11-26): III capital roads stay FÖRI, the district body may tow; VIII stays FÖRI without the tow note', () => {
+    // Szentendrei út 1/9.4 in III: II.1 m) lets Óbuda-Békásmegyer tow there, FÖRI still fines.
+    const iii = at(47.570015, 19.048352)
+    expect(iii).toMatchObject({ districtRoman: 'III', primary: { id: 'fori' }, reason: { code: 'capital-road', districtTows: true }, confidence: 'valószínű' })
+    expect(iii.alternatives[0]).toMatchObject({ role: 'district', authority: { id: 'district-03' } })
+    // József körút 2/378 in VIII: clamp only, no tow note.
+    const viii = at(47.49054, 19.070695)
+    expect(viii).toMatchObject({ districtRoman: 'VIII', primary: { id: 'fori' }, reason: { code: 'capital-road' } })
+    expect((viii.reason as { districtTows?: boolean }).districtTows).toBeUndefined()
+    // The III towing covers all capital areas: Flórián tér (square) and Keled út (section ends not placed) carry it too.
+    expect(at(47.5409, 19.041494)).toMatchObject({ districtRoman: 'III', primary: { id: 'fori' }, reason: { code: 'capital-square', districtTows: true } })
+    expect(at(47.56716, 19.037467)).toMatchObject({ districtRoman: 'III', primary: { id: 'fori' }, reason: { code: 'capital-road-unplaced', districtTows: true } })
+  })
+
   it('a listed square stays bizonytalan', () => {
     expect(at(47.503634, 19.079608)).toMatchObject({ primary: { id: 'district-07' }, confidence: 'bizonytalan' })
   })
